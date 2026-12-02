@@ -178,7 +178,7 @@ func (q Quantity) ConvertContext(
 	targetAmount, err := conversion.divideContext(ctx, numerator, denominator)
 	if err != nil {
 		// Context sentinels have an exact-identity contract at this boundary.
-		if err == context.Canceled || err == context.DeadlineExceeded { //nolint:errorlint
+		if err == context.Canceled || err == context.DeadlineExceeded { //nolint:errorlint // context sentinels have an exact-identity contract at this boundary
 			return Quantity{}, err
 		}
 		return Quantity{}, fmt.Errorf("convert %s to %s: %w", q.unit, target, err)

@@ -152,14 +152,14 @@ func TestContextFirstMethodsCheckContextBeforeInvalidArguments(t *testing.T) {
 			canceled, cancel := context.WithCancel(context.Background())
 			cancel()
 			// Exact error identity is part of the public context contract.
-			if err := operation.call(canceled); err != context.Canceled { //nolint:errorlint
+			if err := operation.call(canceled); err != context.Canceled { //nolint:errorlint // exact sentinel identity is the asserted contract
 				t.Fatalf("canceled context error = %v, want context.Canceled", err)
 			}
 
 			expired, cancelDeadline := context.WithDeadline(context.Background(), time.Unix(0, 0))
 			defer cancelDeadline()
 			// Exact error identity is part of the public context contract.
-			if err := operation.call(expired); err != context.DeadlineExceeded { //nolint:errorlint
+			if err := operation.call(expired); err != context.DeadlineExceeded { //nolint:errorlint // exact sentinel identity is the asserted contract
 				t.Fatalf("expired context error = %v, want context.DeadlineExceeded", err)
 			}
 		})
@@ -285,7 +285,7 @@ func TestConvertContextPreservesCancellationIdentityAtQuotient(t *testing.T) {
 			ctx := &cancelAfterErrChecks{remaining: 5, err: sentinel}
 			result, err := quantity.ConvertContext(ctx, measurement.Centimetre, measurement.ExactConversion())
 			// Exact error identity is the regression contract at this boundary.
-			if err != sentinel || result.Unit() != "" { //nolint:errorlint
+			if err != sentinel || result.Unit() != "" { //nolint:errorlint // exact sentinel identity is the asserted contract
 				t.Fatalf("ConvertContext() = %v, %v, want zero and exact %v", result, err, sentinel)
 			}
 		})
@@ -377,7 +377,7 @@ func TestContextCancellationStopsComposedAndPureDecimalWork(t *testing.T) {
 
 			zero, callErr := operation.call(&cancelAfterErrChecks{remaining: operation.remaining})
 			// Exact error identity is part of the public context contract.
-			if callErr != context.Canceled || !zero { //nolint:errorlint
+			if callErr != context.Canceled || !zero { //nolint:errorlint // exact sentinel identity is the asserted contract
 				t.Fatalf("operation = zero %t, %v; want zero and context.Canceled", zero, callErr)
 			}
 		})
@@ -385,13 +385,13 @@ func TestContextCancellationStopsComposedAndPureDecimalWork(t *testing.T) {
 
 	beforeCompare := &cancelAfterErrChecks{remaining: 2}
 	// Exact error identity is part of the public context contract.
-	if result, err := oneMetre.CompareContext(beforeCompare, oneMetre, conversion); err != context.Canceled || result != 0 { //nolint:errorlint
+	if result, err := oneMetre.CompareContext(beforeCompare, oneMetre, conversion); err != context.Canceled || result != 0 { //nolint:errorlint // exact sentinel identity is the asserted contract
 		t.Fatalf("CompareContext() = %d, %v, want zero and context.Canceled", result, err)
 	}
 
 	beforeClamp := &cancelAfterErrChecks{remaining: 3}
 	// Exact error identity is part of the public context contract.
-	if result, err := oneMetre.ClampContext(beforeClamp, oneMetre, twoMetres, conversion); err != context.Canceled || result.Unit() != "" { //nolint:errorlint
+	if result, err := oneMetre.ClampContext(beforeClamp, oneMetre, twoMetres, conversion); err != context.Canceled || result.Unit() != "" { //nolint:errorlint // exact sentinel identity is the asserted contract
 		t.Fatalf("ClampContext() = %v, %v, want zero and context.Canceled", result, err)
 	}
 }
@@ -409,14 +409,14 @@ func TestContextIsNotRetainedAcrossConcurrentCalls(t *testing.T) {
 		wait.Add(1)
 		go func() {
 			defer wait.Done()
-			ctx := context.Background()
+			ctx := context.WithoutCancel(canceled)
 			if index%2 == 0 {
 				ctx = canceled
 			}
 			result, err := quantity.ConvertContext(ctx, measurement.Centimetre, conversion)
 			if ctx == canceled {
 				// Exact error identity is part of the public context contract.
-				if err != context.Canceled || result.Unit() != "" { //nolint:errorlint
+				if err != context.Canceled || result.Unit() != "" { //nolint:errorlint // exact sentinel identity is the asserted contract
 					t.Errorf("canceled ConvertContext() = %v, %v", result, err)
 				}
 				return
