@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "nil-context",
+      "path": "context_test.go",
+      "message_key": "nil-context",
+      "source_fingerprint": "efb84124e9a49bb69c6e8d218c489987ed1929324cad3d54252c1719f5523007",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "dimension.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "0609ddad3699ed16aaae537878a9e2bbb5494e33d92074e7e74ba9deaf11ad2b",
+      "count": 2
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "dimension.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "e820746f1b93f15038cee86d3852a6a91d1f2db27da798d3a08e8f632e8e4010",
+      "count": 4
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "e0175ffe49df1009e280aaa9d15deb37e1ab964b31ef64641a79735670c90635",
+      "count": 1
+    },
+    {
+      "rule_id": "sentinel-error-comparison",
+      "path": "quantity.go",
+      "message_key": "sentinel-comparison",
+      "source_fingerprint": "a90df5cbb09428d32e0fbbce8be0369389354e6054609656c5663735ecacf382",
+      "count": 1
+    },
+    {
+      "rule_id": "sentinel-error-comparison",
+      "path": "quantity.go",
+      "message_key": "sentinel-comparison",
+      "source_fingerprint": "cb40924067f719586e7b190c770f6f73abae906b01d55a8b2fe7152983303a9e",
+      "count": 1
+    }
+  ]
+}
