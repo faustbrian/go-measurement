@@ -23,10 +23,164 @@
       "count": 4
     },
     {
+      "rule_id": "context/no-background",
+      "path": "dimensions.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "0d9a635463c911b6616374fecea21a5e2b4649703a3bfebced249e677b2612d8",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "dimensions.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "27b19c7addc4c3f23977f55baad582cd10fbaecf7d746e3f27ea7ed214824231",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "dimensions.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "7daceb7ee9d844959db01191439c0503b4a8f524ebac76c63d355e4e8bb8ac7e",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "dimensions.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "a55a1f836ae06c855b0aebaaa3ad8c5b3c2f8a28a89344a754b6ac8d34c47767",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "dimensions.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "d58bd6f6e0f6878ee88415d16e2fccb604a97ef0f32742ea90f4fb4ef37c9b2c",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "dimensions.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "f325655cfc97ed50348f38dfd3f4f3ac7204d5ff9847d2f8c071574bb9ce532c",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "encoding.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "b4ea6288edcd910a958db9fa586a0903d4cf647a1a262bb775e32c29c7993d5e",
+      "count": 1
+    },
+    {
       "rule_id": "resource-not-closed",
       "path": "mutation_boundaries_internal_test.go",
       "message_key": "resource-not-closed",
       "source_fingerprint": "e0175ffe49df1009e280aaa9d15deb37e1ab964b31ef64641a79735670c90635",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "24173b8ccae1bb1f02cd1edd0d79cf512a1562dcf5d86cabd500af5bec0202eb",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "25b9ab52a619c1430a4cfe2feb0fd09bf81a0a162046e3d310ae321eba6dd539",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "28857ffe3a74f2c0a48c71b253417be2ff09244390b49e878982f34ea4242e9c",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "33e2cb4fe792c451c1d4ce527cb6d5e88a77dcd9e81e85be22d159e24198f574",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "7dc7d8b8c834869fe536661e3e4e798cee1ecb471548061cd2ce06f070468467",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "9a46d5acfee631ba2837dcde3b22f8aa29d2ecc881d52eaf2b427c2dd4e7994d",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "9b5d9ee617df85962070b1615f34322709a50902dbb5d55d1de4966421c2c353",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "b2de27cb4413c8e7aefda3065128c0f38c6a3db91ca44816494f22f1775d319b",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "bfe60d959dc844a02a854b111b8af7eeefe7ef0a9c941871f7a1385abf8d5fc2",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "cf0ad5268577ec95d3df1b6668c7a8fd2b7680b82287f33fb681a9adc1d7a0da",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "d2c9754c5329794cc00461877a3110742fe9c62acac731b911c0508b549c7961",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "d85f37a3a5ab7c77d12cf02d8fff242a4070ad53003effcabbe707fc6c6b2f17",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "df250ecb3efb9e26843341a5b0ae0c9e3375f4a5b796c2e5762f08870e066d53",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "quantity.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "ecf441ad4cdcff72335e062dd4daf1a8c2b909cdf74e1b6cbb02858f083a4565",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "quantity.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "d75c52b819d11786fad301b95b71211a2facaf0dca99298e9a385b0f98ea02f4",
       "count": 1
     },
     {
