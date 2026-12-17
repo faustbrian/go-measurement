@@ -12,8 +12,8 @@ ingress or egress. Reuse immutable profiles and conversion contexts safely
 across goroutines. Keep input limits proportional to actual carrier payloads.
 
 `go test ./... -run '^$' -bench Benchmark -benchmem -benchtime=100ms` records
-allocations for conversion and loading-metre paths. `make check-full` retains
-the configured benchmark campaign; ordinary local and PR checks do not run it.
+allocations for conversion and loading-metre paths. Local and PR checks do not
+run benchmarks.
 Benchmarks are regression signals, not cross-machine service-level guarantees.
 No hidden cache trades memory for speed.
 

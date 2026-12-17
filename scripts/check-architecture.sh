@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-if find . -type f -name '*.go' ! -path './.git/*' ! -path './.golib-tooling/*' \
-	! -path './.verification/*' ! -name 'doc.go' ! -name '*_test.go' \
+if find . -type f -name '*.go' ! -path './.git/*' \
+	! -name 'doc.go' ! -name '*_test.go' \
 	-exec grep -En \
 	'github.com/faustbrian/go-(money|geo)|(^|[^[:alnum:]_])(float32|float64)([^[:alnum:]_]|$)' {} +; then
 	printf 'forbidden ownership or binary-float dependency found\n' >&2
