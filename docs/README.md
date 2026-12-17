@@ -1,6 +1,6 @@
 # Documentation
 
-[Repository entry](../README.md) · [Versioned ecosystem](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/README.md)
+[Repository entry](../README.md)
 
 Start with [quickstart.md](quickstart.md), then choose the topic matching the
 integration boundary. [api.md](api.md) is the supported surface inventory;

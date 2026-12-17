@@ -14,7 +14,7 @@ Internal packages and non-releasable fixtures are intentionally excluded.
 | Import path | Responsibility |
 | --- | --- |
 | [`github.com/faustbrian/go-measurement/v3`](../doc.go) | Use for immutable quantities, dimensions, exact or explicitly rounded conversions, and logistics formulas. |
-| [`github.com/faustbrian/go-measurement/v3/adapters/wire`](../adapters/wire/wire.go) | Use for bounded JSON and XML encoding or decoding through the Golib wire contracts. |
+| [`github.com/faustbrian/go-measurement/v3/adapters/wire`](../adapters/wire/wire.go) | Use for bounded JSON and XML encoding or decoding through the go-wire contracts. |
 | [`github.com/faustbrian/go-measurement/v3/measurementwire`](../measurementwire/wire.go) | Deprecated compatibility path for bounded wire encoding; use adapters/wire. |
 
 Choose the next guide in the [documentation index](README.md)
