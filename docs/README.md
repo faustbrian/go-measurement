@@ -26,7 +26,6 @@ and [conformance matrix](../specification/README.md).
 - [Quickstart](quickstart.md) — `docs/quickstart.md`
 - [Security threat model](security.md) — `docs/security.md`
 - [Serialization And Adapters](serialization.md) — `docs/serialization.md`
-- [Source documentation audit](source-documentation-audit.md) — `docs/source-documentation-audit.md`
 - [Standards And Formula Sources](sources.md) — `docs/sources.md`
 - [Specification decisions](specification-decisions.md) — `docs/specification-decisions.md`
 - [Troubleshooting](troubleshooting.md) — `docs/troubleshooting.md`
