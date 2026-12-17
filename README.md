@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/faustbrian/go-measurement/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/faustbrian/go-measurement/actions/workflows/ci.yml)
 [![CodeQL](https://img.shields.io/badge/CodeQL-required-blue)](https://github.com/faustbrian/go-measurement/actions/workflows/ci.yml)
+[![Documentation](https://img.shields.io/badge/docs-checked_in_CI-blue)](docs/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-measurement/v3.svg)](https://pkg.go.dev/github.com/faustbrian/go-measurement/v3)
 [![Release](https://img.shields.io/github/v/release/faustbrian/go-measurement?sort=semver)](https://github.com/faustbrian/go-measurement/releases)
 [![Go](https://img.shields.io/badge/go-1.27.0-00ADD8?logo=go)](https://go.dev/)
